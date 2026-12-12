@@ -1,5 +1,5 @@
 // sop service worker. Key id 2241e7cb053b89f6 (changes with every password change).
-var APP = 'sop', KID = '2241e7cb053b89f6', CACHE = APP + '-' + '20261212-101132', MAXOFF = 72 * 3600000;
+var APP = 'sop', KID = '2241e7cb053b89f6', CACHE = APP + '-' + '20261212-102207', MAXOFF = 72 * 3600000;
 var META = 'meta/last-online';
 var FILES = ["manifest.webmanifest", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "favicon.ico"];
 var ROOT = new URL('./', self.location.href).pathname;
